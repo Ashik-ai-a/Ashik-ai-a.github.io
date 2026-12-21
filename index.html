@@ -282,6 +282,18 @@
   }
   .project:hover .v8 i:first-child { transform: translateY(-10%); }
 
+  /* ---------- Logos and results ---------- */
+  .logo-tile { display: grid; place-items: center; }
+  .logo-tile img { display: block; max-width: 62%; max-height: 62%; }
+  .use { margin-top: .9rem; max-width: 42ch; color: var(--mute); text-wrap: pretty; }
+  .use b { color: var(--text); font-weight: 500; }
+  .mark { display: block; width: 3.5rem; height: 3.5rem; margin-bottom: 1rem; }
+  .results { display: grid; align-items: center; padding: clamp(1rem, 3vw, 3rem); }
+  .results table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .results caption { padding-bottom: 1rem; text-align: left; color: var(--mute); }
+  .results th, .results td { padding: .7rem .5rem .7rem 0; border-top: 1px solid var(--line); text-align: left; font-weight: 500; }
+  .results thead th { color: var(--mute); }
+
   /* ---------- Footer ---------- */
   .site-footer { padding-block: clamp(3rem, 8vw, 8rem) 2rem; }
   .site-footer h2 {
@@ -364,14 +376,118 @@
        <img class="visual" src="images/your-file.jpg" alt="Describe it" style="width:100%;object-fit:cover">
   -->
 
-<article class="project" id="arc"><div class="visual"><video controls preload="metadata" playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#111" src="ARC-genz-film.mp4">Your browser cannot play this video.</video></div><div><p class="category">Android prototype</p><h3>ARC</h3><p class="description">An app concept for intentional phone use. This film and APK are experimental.</p><a class="more" href="ARC-0.4.1.apk" download>Download APK &rarr;</a></div></article>
-<article class="project"><div class="visual v2" aria-hidden="true"><i></i><i></i></div><div><p class="category">Hospitality website</p><h3>CASANADA Homestay</h3><p class="description">A website for a homestay.</p><a class="more" href="https://casanadahomestay.in">Visit website &rarr;</a></div></article>
-<article class="project"><div class="visual v3" aria-hidden="true"><i></i><i></i></div><div><p class="category">Windows app</p><h3>Aura Island</h3><p class="description">A meeting companion with an on-screen island for speech-to-text and suggestions.</p></div></article>
+<article class="project" id="arc">
+  <div class="visual"><video controls preload="metadata" playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#111" src="ARC-genz-film.mp4">Your browser cannot play this video.</video></div>
+  <div>
+    <img class="mark" src="images/arc.png" alt="">
+    <p class="category">Android prototype</p>
+    <h3>ARC</h3>
+    <p class="description">Shows where your screen time goes, with goals, daily app limits and a small live island for the app you are using. It has no internet permission, so usage data stays on the phone. This film and APK are experimental.</p>
+    <p class="use"><b>Useful for:</b> anyone who wants to scroll less.</p>
+    <a class="more" href="ARC-0.4.1.apk" download>Download APK &rarr;</a>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#1d1b18"><img src="images/nivest.png" alt="Nivest logo" loading="lazy"></div>
+  <div>
+    <p class="category">Financial planning app</p>
+    <h3>Nivest</h3>
+    <p class="description">Enter your details once and get a plan: emergency fund, insurance cover, retirement savings, monthly SIPs, debt and a to-do list. It works offline.</p>
+    <p class="use"><b>Useful for:</b> students, families and first-time investors.</p>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#efe7da"><img src="images/aura-island.png" alt="Aura Island icon" loading="lazy"></div>
+  <div>
+    <p class="category">Windows app</p>
+    <h3>Aura Island</h3>
+    <p class="description">Turns meeting audio into live text, spots questions and shows a short suggested answer in a small floating island. An early version.</p>
+    <p class="use"><b>Useful for:</b> online meetings, client calls and practice sessions.</p>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#a8a08f"><img src="images/triggr.png" alt="Triggr logo" loading="lazy"></div>
+  <div>
+    <p class="category">Market alerts</p>
+    <h3>Triggr</h3>
+    <p class="description">Watches official Indian market announcements and price bands, sends alerts and builds a daily list of stocks to look at. For information only; it never places orders.</p>
+    <p class="use"><b>Useful for:</b> investors who want key company news without checking all day.</p>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#1d1b18"><img src="images/airhop-arcade.png" alt="AirHop Arcade logo" loading="lazy"></div>
+  <div>
+    <p class="category">Camera games</p>
+    <h3>AirHop Arcade</h3>
+    <p class="description">Four games you control by moving your hand in front of the phone camera. Play alone or pass the phone between up to five players. Camera images stay on the device.</p>
+    <p class="use"><b>Useful for:</b> family time, parties and children.</p>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#efe7da"><img src="images/rove.png" alt="Rove logo" loading="lazy"></div>
+  <div>
+    <p class="category">Payments prototype</p>
+    <h3>Rove</h3>
+    <p class="description">Scans a UPI QR, opens your own UPI app to pay and rounds up spending into savings. It also tracks credit card due dates.</p>
+    <p class="use"><b>Useful for:</b> saving small amounts while you spend and avoiding card interest.</p>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#ffffff"><img src="images/they.png" alt="They. wordmark" loading="lazy"></div>
+  <div>
+    <p class="category">Shopping app design</p>
+    <h3>They.</h3>
+    <p class="description">A clickable design for an inclusive fashion and lifestyle shop for Gen Z and the LGBTQ+ community in India. A prototype, not a working shop.</p>
+    <p class="use"><b>Useful for:</b> showing the idea to users, partners and investors.</p>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#1d1b18"><img src="images/kateeleshwari.png" alt="Sri Kateeleshwari Holidays logo" loading="lazy"></div>
+  <div>
+    <p class="category">Travel website</p>
+    <h3>Sri Kateeleshwari Holidays</h3>
+    <p class="description">A website for a travel company in Karkala, showing its vehicles, services and destinations, with an enquiry form and WhatsApp.</p>
+    <p class="use"><b>Useful for:</b> booking a bus or tempo traveller.</p>
+    <a class="more" href="https://kateeleshwariholidays.in">Visit website &rarr;</a>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual logo-tile" style="background:#ffffff"><img src="images/casanada.png" alt="CASANADA Homestay logo" loading="lazy" style="max-height:92%"></div>
+  <div>
+    <p class="category">Hospitality website</p>
+    <h3>CASANADA Homestay</h3>
+    <p class="description">A website for a homestay.</p>
+    <p class="use"><b>Useful for:</b> guests planning a stay.</p>
+    <a class="more" href="https://casanadahomestay.in">Visit website &rarr;</a>
+  </div>
+</article>
+
+<article class="project">
+  <div class="visual results"><table>
+    <caption>Backtest of ₹1 crore, to 2026</caption>
+    <thead><tr><th scope="col">Start</th><th scope="col">CHIRAG 8+1</th><th scope="col">Nifty fund</th></tr></thead>
+    <tbody><tr><th scope="row">Jan 2005</th><td>₹21.64 cr</td><td>₹14.45 cr</td></tr><tr><th scope="row">Jan 2010</th><td>₹3.56 cr</td><td>₹5.52 cr</td></tr></tbody>
+  </table></div>
+  <div>
+    <p class="category">Trading research</p>
+    <h3>CHIRAG Strategy</h3>
+    <p class="description">A private trading research project on the Indian market. In backtests, the 8+1 version beat a Nifty index fund from 2005 but not from 2010.</p>
+    <p class="use"><b>Useful for:</b> research and learning, not investment advice.</p>
+    <p class="use">After trading charges, before income tax. Backtest results are not real trading profits and do not promise future returns.</p>
+  </div>
+</article>
+
 <article class="project"><div class="visual v4" aria-hidden="true"><i></i><i></i></div><div><p class="category">Financial modeling</p><h3>Algo Trading</h3><p class="description">A project exploring financial modeling and backtest visualization.</p></div></article>
-<article class="project"><div class="visual v5" aria-hidden="true"><i></i><i></i></div><div><p class="category">Financial planning</p><h3>Nivest</h3><p class="description">A financial planning app.</p></div></article>
-<article class="project"><div class="visual v6" aria-hidden="true"><i></i><i></i></div><div><p class="category">Trading research</p><h3>CHIRAG Strategy</h3><p class="description">A trading strategy project.</p></div></article>
+
 <article class="project"><div class="visual v2" aria-hidden="true"><i></i><i></i></div><div><p class="category">Software</p><h3>Client software</h3><p class="description">Software work for a client.</p></div></article>
-<article class=project><div class="visual v3" aria-hidden=true><i></i><i></i></div><div><p class=category>Travel website</p><h3>Sri Kateeleshwari Tours &amp; Travels</h3><p class=description>A travel website with an enquiry form and WhatsApp.</p></div></article>
 
 </main>
 
